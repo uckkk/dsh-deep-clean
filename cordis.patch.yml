@@ -1,0 +1,3 @@
+- insert:
+    - id: deep-clean
+      name: 'dsh-deep-clean'
